@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhijeet Joshi</title>
+<meta name="claude:search" content="An interactive career page for an engineering and architecture leader in financial services. Visitors ask a built-in twin questions about his career and see the answer, its sources and how it was chosen, then browse impact figures, a career timeline, skills and credentials. Dark plum page with rose accents, like a personal portfolio with a chat demo.">
+<meta name="description" content="Abhijeet Joshi: engineering and architecture leader in capital markets and OTC derivatives. Ask his twin about his work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#ask">Abhijeet Joshi</a>
+  <nav class="scroll" aria-label="Sections">
+    <a href="#ask">Ask</a><a href="#impact">Impact</a><a href="#creds">Certifications</a><a href="#career">Career</a><a href="#skills">Skills</a><a href="#how">How it works</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="band hero" id="ask">
+  <div class="intro">
+    <h1 id="name">Abhijeet Joshi</h1>
+    <p class="role" id="title"></p>
+    <p class="focus" id="focus"></p>
+    <p class="sum" id="summary"></p>
+    <div class="stackrow" id="stackrow" aria-label="Core stack"></div>
+    <div class="cta" id="cta"></div>
+  </div>
+
+  <div class="twin" aria-label="Ask my twin">
+    <div class="twin-head">
+      <div><strong>Ask my twin</strong><span>From my CV and projects, with sources</span></div>
+      <span class="live">Runs in your browser</span>
+    </div>
+    <div class="log" id="log" aria-live="polite"></div>
+    <div class="chips" id="starters"></div>
+    <form class="askbar" id="askform" autocomplete="off">
+      <label class="sr" for="q">Ask a question about Abhijeet</label>
+      <input id="q" name="q" type="text" maxlength="200" placeholder="Ask about leadership, architecture, cloud…">
+      <button type="submit">Ask</button>
+    </form>
+  </div>
+</section>
+
+<section class="band trace-band" aria-label="How the last answer was found">
+  <div class="trace" id="trace">
+    <div class="stage" data-s="0"><b>Understand</b><span>Picks out the key words and adds related ones.</span><div class="out" id="t0"></div></div>
+    <div class="stage" data-s="1"><b>Retrieve</b><span>Scores every knowledge card against those words.</span><div class="out" id="t1"></div></div>
+    <div class="stage" data-s="2"><b>Rank</b><span>Re-orders by title match and coverage.</span><div class="out" id="t2"></div></div>
+    <div class="stage" data-s="3"><b>Ground-check</b><span>Answers only if the best card clears the bar.</span><div class="out" id="t3"></div></div>
+  </div>
+  <div class="sources" id="sources"><p class="muted">Ask a question and the cards behind the answer show here, ranked.</p></div>
+</section>
+
+<section class="band" id="impact">
+  <h2>Delivery at scale, measured</h2>
+  <div class="stats" id="stats"></div>
+  <div class="bars">
+    <div class="bar-card">
+      <h3>Time-to-production</h3>
+      <div class="row"><span>Before</span><div class="track"><i style="width:100%"></i></div><em>Baseline</em></div>
+      <div class="row"><span>After</span><div class="track"><i class="hot" style="width:25%"></i></div><em>About 75% shorter</em></div>
+    </div>
+    <div class="bar-card">
+      <h3>Manual intervention</h3>
+      <div class="row"><span>Before</span><div class="track"><i style="width:100%"></i></div><em>Baseline</em></div>
+      <div class="row"><span>After</span><div class="track"><i class="hot" style="width:20%"></i></div><em>About 80% less, through STP</em></div>
+    </div>
+  </div>
+  <p class="note">Figures as stated in my CV for the derivatives platform transformation.</p>
+</section>
+
+<section class="band alt" id="creds">
+  <h2>Certifications and education</h2>
+  <div class="certs" id="certgroups"></div>
+  <div class="creds">
+    <div><h3>Education</h3><ul id="edu"></ul></div>
+    <div><h3>Recognition</h3><ul><li>Selected among my firm's top 100 technologists globally, 2022</li><li>Chapter lead in Singapore for the firm's senior engineering community</li></ul></div>
+  </div>
+</section>
+
+<section class="band" id="career">
+  <h2>Career</h2>
+  <p class="lede">Select a role to see the detail.</p>
+  <div class="timeline" id="timeline"></div>
+  <div class="role-detail" id="roledetail"></div>
+</section>
+
+<section class="band alt" id="skills">
+  <h2>Skills and stack</h2>
+  <p class="lede">Select any skill to ask the twin about it.</p>
+  <div class="skills" id="skilllist"></div>
+</section>
+
+<section class="band" id="how">
+  <h2>How the twin works</h2>
+  <div class="how">
+    <div><b>A curated knowledge base</b><p>Short cards written from my CV and public projects, and checked by me. Each answer is quoted word for word, with its source.</p></div>
+    <div><b>Retrieval, not generation</b><p>Your question is matched to cards by weighted keyword scoring with related-term expansion, then re-ranked.</p></div>
+    <div><b>A grounding bar</b><p>If no card is a strong enough match, the twin says it doesn't know rather than guessing.</p></div>
+    <div><b>Private by design</b><p>Everything runs in your browser. Your questions are not sent or stored anywhere.</p></div>
+  </div>
+  <p class="note">No language model runs on this page. It is a small, honest retrieval demo; the same pattern scales to embeddings and an LLM behind a server.</p>
+</section>
+</main>
+
+<footer class="band foot" id="contact">
+  <h2>Let's talk</h2>
+  <p class="lede">The best way to reach me is email or LinkedIn.</p>
+  <div class="cta" id="cta2"></div>
+  <p class="small">© <span id="yr"></span> Abhijeet Joshi</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
