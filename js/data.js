@@ -9,6 +9,7 @@
     stack: ["Java", "Spring Boot", "Apache Kafka", "Microservices", "Domain-based architecture", "MongoDB", "Oracle", "AWS", "Terraform", "CI/CD"],
     links: {
       email: "jabhijeet@gmail.com",
+      cv: "Abhijeet_Joshi_CV.pdf",
       linkedin: "https://www.linkedin.com/in/abhijeet-joshi-5b080928",
       github: "https://github.com/jabhijeet"
     },
@@ -221,6 +222,9 @@
     { id: "p-buy", title: "Build versus buy", from: "Public project: architecture governance",
       keywords: "build buy vs versus vendor vendors product off shelf in house open source",
       answer: "My test: <strong>buy or adopt what is commodity, build where the fit decides whether it works</strong>. A recorded example from my public architecture-governance project: for policy checks I compared a mature general-purpose policy engine with a small rule format of our own. The engine was more powerful, but the people who own the controls couldn't read its language, so their approval would have been a formality. I chose the small readable format, and accepted that it can express less." },
+    { id: "cv", solo: true, title: "Download his CV", from: "CV",
+      keywords: "cv resume curriculum vitae download pdf copy file",
+      answer: "You can download my CV here: <a href=\"Abhijeet_Joshi_CV.pdf\" target=\"_blank\" rel=\"noopener\"><strong>Abhijeet_Joshi_CV.pdf</strong></a> (two pages)." },
     { id: "contact", title: "How to reach him", from: "Contact",
       keywords: "contact email reach linkedin github talk connect touch call",
       answer: "The best way to reach me is email at <strong>jabhijeet@gmail.com</strong>, or on LinkedIn. The links are at the bottom of this page." }

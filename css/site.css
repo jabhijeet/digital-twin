@@ -135,3 +135,4 @@ h1{font-weight:300;font-size:clamp(44px,7vw,84px);letter-spacing:-.02em;margin-b
 .cert{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
 .cert h3{color:var(--rose);font-size:15px;font-weight:600}
 .cert p{margin:0 0 6px;color:var(--ink)}
+.brand,.twin-head .live{flex:none}

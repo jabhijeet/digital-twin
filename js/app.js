@@ -14,6 +14,7 @@
   const L = P.links;
   const contact =
     `<a class="btn main" href="mailto:${esc(L.email)}">Email me</a>` +
+    `<a class="btn" href="${esc(L.cv)}" target="_blank" rel="noopener">Download CV</a>` +
     `<a class="btn" href="${esc(L.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>` +
     `<a class="btn" href="${esc(L.github)}" target="_blank" rel="noopener">GitHub</a>` +
     `<span class="mail">${esc(L.email)}</span>`;

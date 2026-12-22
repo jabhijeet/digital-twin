@@ -11,6 +11,7 @@ A static personal page with an **"Ask my twin"** panel: visitors ask questions a
 | File | What it holds |
 |---|---|
 | `index.html` | Page layout and fixed text |
+| `Abhijeet_Joshi_CV.pdf` | Public CV behind the "Download CV" button |
 | `css/site.css` | Styles |
 | `js/data.js` | **All personal content**: profile, roles, skills, and the twin's knowledge cards |
 | `js/engine.js` | The twin: tokenize and expand, score, re-rank, grounding check |
