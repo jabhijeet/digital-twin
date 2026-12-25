@@ -15,7 +15,7 @@
     },
     stats: [
       { n: "15+", l: "years building platforms for banks" },
-      { n: "~30", l: "engineers across 7 teams I guide on architecture and design" },
+      { n: "~50", l: "engineers worked with across global projects, on architecture and design" },
       { n: "~75%", l: "faster time-to-production" },
       { n: "~80%", l: "less manual work through STP" }
     ],
@@ -26,7 +26,7 @@
         line: "Joined in July 2018 as Senior Associate, then Vice President, and Senior Vice President since 2023. I lead the OTC derivatives technology team in Singapore, hands-on, and I am the first point of contact in APAC when these platforms have an issue.",
         points: [
           "Also part of the design and architecture strategy team for these platforms",
-          "Work with ~30 engineers in 7 teams across Asia, Europe and the US, guiding them on architecture and design",
+          "Guide architecture and design across multiple global projects, working with ~50 engineers in Asia, Europe and the US",
           "Work closely with Executive Directors and Managing Directors, and take on cross-functional assignments beyond my own team",
           "Directed the modernization of derivatives platforms from legacy technology to cloud-native microservices, cutting time-to-production by ~75%",
           "Architected automated straight-through processing across derivatives workflows, cutting manual intervention by ~80%",
@@ -85,7 +85,7 @@
     ],
     education: [
       "MSc Advanced Computer Science and IT Management, University of Manchester, Merit, 2011",
-      "Bachelor of Information Technology, SGGS Institute, Distinction, 2008"
+      "BTech in Information Technology, SGGS Institute, Distinction, 2008"
     ],
     starters: [
       "What has he modernized, and what changed?",
@@ -104,10 +104,10 @@
       answer: "I'm <strong>Abhijeet Joshi</strong>, an engineering and architecture leader with 15+ years in financial services. I joined a <strong>global private bank</strong> in Singapore in 2018 as a Senior Associate, moved up to Vice President, and have been a <strong>Senior Vice President</strong> since 2023. I lead its <strong>OTC derivatives technology team in Singapore</strong>, hands-on. My work sits where capital markets meet cloud-native, event-driven and data-platform architecture." },
     { id: "current", title: "Current role", from: "Work experience",
       keywords: "current role today now job bank svp senior vice president singapore position responsibilities join joined joining bank bank promoted lead team apac vp associate title progression employer company",
-      answer: "Since July 2018 I've been with a <strong>global private bank</strong> in Singapore: first as a Senior Associate, then Vice President, and <strong>Senior Vice President since 2023</strong>. I <strong>lead the OTC derivatives technology team in Singapore</strong>, hands-on, and sit on the design and architecture strategy team. I work with about 30 engineers across 7 teams, guiding them on architecture and design, and closely with Executive Directors and Managing Directors." },
+      answer: "Since July 2018 I've been with a <strong>global private bank</strong> in Singapore: first as a Senior Associate, then Vice President, and <strong>Senior Vice President since 2023</strong>. I <strong>lead the OTC derivatives technology team in Singapore</strong>, hands-on, and sit on the design and architecture strategy team. Across multiple global projects I've worked with about 50 engineers, guiding architecture and design, and I work closely with Executive Directors and Managing Directors." },
     { id: "leadership", title: "Working with distributed teams", from: "Work experience",
-      keywords: "lead leadership manage management team teams people engineers global distributed matrix size org scale stakeholders guide mentor",
-      answer: "I lead the <strong>OTC derivatives technology team in Singapore</strong>, hands-on. Beyond my team, I work with <strong>about 30 engineers in 7 teams</strong> across Asia, Europe and the US, and <strong>guide them on architecture and design</strong>. I partner with senior technology and business stakeholders on the decisions that shape the platforms." },
+      keywords: "lead leadership manage management team teams people report reports reporting engineers global distributed matrix size org scale stakeholders guide mentor",
+      answer: "I lead the <strong>OTC derivatives technology team in Singapore</strong>, hands-on. My architecture role is wider than that team: across multiple global projects I've worked with <strong>about 50 engineers</strong> in Asia, Europe and the US, and <strong>guided them on architecture and design</strong>. I partner with senior technology and business stakeholders on the decisions that shape the platforms." },
     { id: "modernization", title: "Derivatives platform transformation", from: "Work experience",
       keywords: "modernized modernised modernize changed modernization modernisation transformation legacy migration microservices cloud release velocity time to production deliver delivered result impact outcome achievement",
       answer: "I directed the modernization of strategic derivatives platforms, moving legacy technology to <strong>cloud-native microservices</strong>. Time-to-production fell by <strong>about 75%</strong>." },
@@ -116,7 +116,7 @@
       answer: "I architected automated <strong>straight-through processing (STP)</strong> across OTC derivatives workflows, which cut manual intervention by <strong>about 80%</strong>. Fewer manual touches on derivatives workflows means fewer chances for operational error." },
     { id: "influence", title: "Influencing teams he doesn't manage", from: "Work experience · Recognition",
       keywords: "influence influencing without authority dont manage teams buy in alignment align persuade convince disagree conflict cross team matrix guide",
-      answer: "Most of the engineers I work with aren't in my reporting line. I guide <strong>about 30 engineers across 7 teams</strong> in Asia, Europe and the US on architecture and design, and contribute to architecture reviews, solution proposals and technology decisions. I also take on <strong>cross-functional assignments</strong>, and as a <strong>chapter lead</strong> for the firm's senior engineering community in Singapore I bring engineers together across teams. When I was selected among the firm's top technologists in 2022, one reason was influencing complex technology decisions with Managing Director-level stakeholders." },
+      answer: "Most of the engineers I work with aren't in my reporting line. Across multiple global projects I've guided <strong>about 50 engineers</strong> in Asia, Europe and the US on architecture and design, and I contribute to architecture reviews, solution proposals and technology decisions. I also take on <strong>cross-functional assignments</strong>, and as a <strong>chapter lead</strong> for the firm's senior engineering community in Singapore I bring engineers together across teams. When I was selected among the firm's top technologists in 2022, one reason was influencing complex technology decisions with Managing Director-level stakeholders." },
     { id: "production", title: "Production issues and support", from: "Work experience",
       keywords: "production incident incidents issues support outage on call firefight problem handle handling apac first point contact escalation resilience",
       answer: "I'm the <strong>first point of contact in APAC</strong> when the derivatives platforms my team supports have an issue, and I lead that team hands-on, so problems come to me first in the region. Resilience has been a theme since BJSS, where I built chaos-engineering style tools that exposed race conditions in distributed systems." },
@@ -179,10 +179,10 @@
       answer: "I work with <strong>MongoDB and Oracle</strong>. My public trade-store project on GitHub shows how I use MongoDB: it holds the trade history and the read views, kept separate from the store that owns the trade state." },
     { id: "fit-cto", solo: true, title: "Why CTO or VP Engineering", from: "Work experience · Recognition",
       keywords: "cto vpe chiefeng engineering leader executive fit why",
-      answer: "I bring three things a CTO or VP Engineering needs together: <strong>delivery results, architecture judgement and credibility with engineers</strong>.<br><br><strong>What I've delivered:</strong> a platform modernization that cut time-to-production by <strong>about 75%</strong>; straight-through processing that cut manual work by <strong>about 80%</strong>; and an enterprise derivatives data platform, from ingestion to accounting.<br><br><strong>How I lead:</strong> I run a team hands-on, guide about 30 engineers in 7 teams across three regions, and turn business priorities into multi-year roadmaps, working closely with Executive Directors and Managing Directors.<br><br><strong>Why it holds up:</strong> 15+ years in regulated financial services, top 100 technologists in my firm (2022), TOGAF 9, and an MIT xPRO certificate in AI strategy." },
+      answer: "I bring three things a CTO or VP Engineering needs together: <strong>delivery results, architecture judgement and credibility with engineers</strong>.<br><br><strong>What I've delivered:</strong> a platform modernization that cut time-to-production by <strong>about 75%</strong>; straight-through processing that cut manual work by <strong>about 80%</strong>; and an enterprise derivatives data platform, from ingestion to accounting.<br><br><strong>How I lead:</strong> I lead a team hands-on, guide architecture on projects involving about 50 engineers across three regions, and turn business priorities into multi-year roadmaps, working closely with Executive Directors and Managing Directors.<br><br><strong>Why it holds up:</strong> 15+ years in regulated financial services, top 100 technologists in my firm (2022), TOGAF 9, and an MIT xPRO certificate in AI strategy." },
     { id: "fit-arch", solo: true, title: "Why Head of Architecture", from: "Work experience · Public project",
       keywords: "headarch chief architect head architecture fit why",
-      answer: "I set direction and stay close to the build. <strong>What I've delivered:</strong> the move of legacy derivatives platforms to cloud-native microservices (time-to-production down <strong>about 75%</strong>), straight-through processing (manual work down <strong>about 80%</strong>) and an enterprise derivatives data platform.<br><br><strong>How I work:</strong> architecture reviews, technology decisions and investment priorities as part of the design and architecture strategy team, guiding about 30 engineers in 7 teams. My public architecture-governance project shows my approach: standards written as testable rules and checked in the delivery pipeline, with people deciding the exceptions. I'm TOGAF 9 certified." },
+      answer: "I set direction and stay close to the build. <strong>What I've delivered:</strong> the move of legacy derivatives platforms to cloud-native microservices (time-to-production down <strong>about 75%</strong>), straight-through processing (manual work down <strong>about 80%</strong>) and an enterprise derivatives data platform.<br><br><strong>How I work:</strong> architecture reviews, technology decisions and investment priorities as part of the design and architecture strategy team, guiding design on projects involving about 50 engineers. My public architecture-governance project shows my approach: standards written as testable rules and checked in the delivery pipeline, with people deciding the exceptions. I'm TOGAF 9 certified." },
     { id: "fit-staff", solo: true, title: "Why Staff or Principal Engineer", from: "Work experience · Recognition",
       keywords: "staff principal engineer distinguished ic individual contributor fit why",
       answer: "I designed high-throughput event-driven processing on Spring Boot and Kafka, architected end-to-end trade ingestion and an enterprise derivatives data platform, and still lead hands-on. In 2022 I was selected among my firm's <strong>top 100 technologists globally</strong>, and I'm now a <strong>chapter lead</strong> for that community." },
@@ -202,8 +202,8 @@
       keywords: "wipro bangalore telecom fault management first job start career 2009 2010 junit mockito",
       answer: "I started my career at <strong>Wipro Technologies</strong> in Bangalore (2009 to 2010), building backend and UI for telecom fault management, including automated integrations with network tower systems for real-time fault detection." },
     { id: "education", title: "Education", from: "Education",
-      keywords: "education degree university manchester msc masters bachelor sggs study studied qualification",
-      answer: "I hold an <strong>MSc in Advanced Computer Science and IT Management</strong> from the University of Manchester (Merit, 2011) and a <strong>Bachelor of Information Technology</strong> from SGGS Institute (Distinction, 2008)." },
+      keywords: "education degree university manchester msc masters bachelor btech sggs study studied qualification",
+      answer: "I hold an <strong>MSc in Advanced Computer Science and IT Management</strong> from the University of Manchester (Merit, 2011) and a <strong>BTech in Information Technology</strong> from SGGS Institute (Distinction, 2008)." },
     // Questions senior panels ask. A card marked pending has no answer yet, and the twin says so.
     { id: "p-tradeoff", title: "A hard architecture trade-off", from: "Public project: trade-store",
       keywords: "trade off tradeoff tradeoffs hardest hard difficult toughest technical toughest decision decision decisions chose choice alternatives compromise consistency outbox",
@@ -216,7 +216,7 @@
       answer: "I try to remove the trade-off by <strong>making controls part of delivery</strong>, not a meeting at the end. In my public architecture-governance project, standards are testable rules that run in each team's pipeline. A clean change moves fast, a real exception goes to a named person, and <strong>missing information blocks a release instead of counting as a pass</strong>. At work, straight-through processing followed the same idea: automating the workflow cut manual intervention by <strong>about 80%</strong>, which also means fewer chances for operational error." },
     { id: "p-people", title: "Growing engineers", from: "Work experience",
       keywords: "hire hires hiring recruit grow growing develop talent coach coaching mentor mentoring culture build team retention junior engineers people",
-      answer: "I grow engineers through <strong>the work itself</strong>: guiding design decisions and architecture reviews with about 30 engineers in 7 teams, and staying hands-on so the advice is practical. As a <strong>chapter lead</strong> for my firm's senior engineering community in Singapore, I bring engineers together beyond their own teams. Earlier, at Cognizant, I mentored junior engineers and ran cross-team knowledge sharing. For how I hire, ask me directly." },
+      answer: "I grow engineers through <strong>the work itself</strong>: guiding design decisions and architecture reviews on projects involving about 50 engineers, and staying hands-on so the advice is practical. As a <strong>chapter lead</strong> for my firm's senior engineering community in Singapore, I bring engineers together beyond their own teams. Earlier, at Cognizant, I mentored junior engineers and ran cross-team knowledge sharing. For how I hire, ask me directly." },
     { id: "p-failure", pending: true, title: "A failure and what he learned", from: "Not written yet",
       keywords: "failure failed mistake lesson learned regret wrong went" },
     { id: "p-buy", title: "Build versus buy", from: "Public project: architecture governance",
